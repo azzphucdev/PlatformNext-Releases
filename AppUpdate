@@ -1,0 +1,349 @@
+{
+  "manifest_version": 1,
+  "update_at": 1798044014599,
+  "platforms": {
+    "ios": {
+      "stable": {
+        "updated_at": "22:03 5/7/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 363,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "blocked_builds": [],
+        "notes": {
+          "en": "- Stability fixes",
+          "vi": "- Sửa lỗi ổn định"
+        },
+        "store_url": "https://apps.apple.com/app/id6741474000",
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "testflight",
+            "url": "https://testflight.apple.com/join/c2cqrUur",
+            "size": "—"
+          }
+        ]
+      },
+      "beta": {
+        "updated_at": "21:10 9/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 363,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "notes": {
+          "en": "- Optimize and improve the application !!",
+          "vi": "- Tối ưu và cải thiện ứng dụng !!"
+        },
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "testflight",
+            "url": "https://testflight.apple.com/join/c2cqrUur",
+            "size": "—"
+          }
+        ]
+      }
+    },
+    "android": {
+      "stable": {
+        "updated_at": "02:56 27/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 365,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "blocked_builds": [],
+        "notes": {
+          "en": "- Stability fixes",
+          "vi": "- Sửa lỗi ổn định"
+        },
+        "store_url": "https://play.google.com/store/apps/details?id=dev.platformnext.vpn",
+        "artifacts": [
+          {
+            "arch": "arm64-v8a",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_arm64.apk",
+            "size": "75 MB",
+            "sha256": "3ac44048d3a7c96a013ec08d0cf51758148cad2cfe70b5a4de8555516ba0ba5a"
+          },
+          {
+            "arch": "armeabi-v7a",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_armeabi-v7a.apk",
+            "size": "77 MB",
+            "sha256": "514bef0e2f3e996d247fff21173687a2ae81c5465357a3bf044df978235eb02a"
+          },
+          {
+            "arch": "universal",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_universal.apk",
+            "size": "137 MB",
+            "sha256": "d1f56056d6d2a95a7133c02eeba2f8c292614a139ebc844d3124ca282917a1c4"
+          }
+        ]
+      },
+      "beta": {
+        "updated_at": "23:23 23/12/2026 UTC+7",
+        "version": "1.1.3",
+        "build": 373,
+        "warn_below_build": 360,
+        "min_build": 355,
+        "artifacts": [
+          {
+            "arch": "arm64-v8a",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_arm64.apk",
+            "size": "76 MB",
+            "sha256": "e9f4f16848dab6fd70d3423bdbc2fa6ba2706f94768a88b7a92f3c129449baef"
+          },
+          {
+            "arch": "armeabi-v7a",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_armeabi-v7a.apk",
+            "size": "78 MB",
+            "sha256": "ee5780999415ad48d1d4f6df91c9c7ab31ca826e0649af1f1d39dff43be77e8c"
+          },
+          {
+            "arch": "universal",
+            "type": "apk",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_universal.apk",
+            "size": "139 MB",
+            "sha256": "f20fa36b8cd4d3d6340ed4372050b03edf675730f692e9c8ac566211e4a5e05f"
+          }
+        ],
+        "notes": {
+          "en": "- Optimize and improve the application !!",
+          "vi": "- Tối ưu và cải thiện ứng dụng !!"
+        }
+      }
+    },
+    "macos": {
+      "stable": {
+        "updated_at": "02:55 27/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 365,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "blocked_builds": [
+          200
+        ],
+        "notes": {
+          "en": "- Stability fixes",
+          "vi": "- Sửa lỗi ổn định"
+        },
+        "artifacts": [
+          {
+            "arch": "universal",
+            "type": "dmg",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_universal.dmg",
+            "size": "137 MB",
+            "sha256": "dbd18e2937a7e3651a845cfe0f1e50f53755a9c931298a74d6f9bfd4642880cb"
+          },
+          {
+            "arch": "universal",
+            "type": "pkg",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_universal.pkg",
+            "size": "138 MB",
+            "sha256": "0fdad34897a9f6c8e12af22c3bcb28d841afa054c53ea000a468ca07f4fc2087"
+          }
+        ]
+      },
+      "beta": {
+        "updated_at": "23:20 23/12/2026 UTC+7",
+        "version": "1.1.3",
+        "build": 373,
+        "warn_below_build": 360,
+        "min_build": 355,
+        "artifacts": [
+          {
+            "arch": "universal",
+            "type": "dmg",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_universal.dmg",
+            "size": "138 MB",
+            "sha256": "3d0710602638a692955f07bfd9e49d0443125dfb8f4561c1babb555b0e3ec8df"
+          },
+          {
+            "arch": "universal",
+            "type": "pkg",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_universal.pkg",
+            "size": "140 MB",
+            "sha256": "25ad2c3771e8b77f3a499e43f210faba7357091b66333c7968dc681aa670c836"
+          }
+        ],
+        "notes": {
+          "en": "- Optimize and improve the application !!",
+          "vi": "- Tối ưu và cải thiện ứng dụng !!"
+        }
+      }
+    },
+    "windows": {
+      "stable": {
+        "updated_at": "03:19 27/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 365,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "blocked_builds": [],
+        "notes": {
+          "en": "- Stability fixes",
+          "vi": "- Sửa lỗi ổn định"
+        },
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "exe",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_arm64.exe",
+            "size": "45 MB",
+            "sha256": "79e52954d3be36c958592a9f8745fcced6926f79a6476b5986ef30a23b5f78be"
+          },
+          {
+            "arch": "x64",
+            "type": "exe",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_x86_64.exe",
+            "size": "52 MB",
+            "sha256": "54ed0c3e9b9795e475df3881721321a5b52c920860eaf1e9417e8bb277bcbeca"
+          }
+        ]
+      },
+      "beta": {
+        "updated_at": "15:47 17/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 350,
+        "warn_below_build": 350,
+        "min_build": 349,
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "exe",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.2-beta%2B350/PlatformNext_arm64.exe",
+            "size": "45 MB",
+            "sha256": "4c4635e346889a468c62150fc48af914a9399ccdec30fd936f0577f64765a4cc"
+          },
+          {
+            "arch": "x64",
+            "type": "exe",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.2-beta%2B350/PlatformNext_x86_64.exe",
+            "size": "53 MB",
+            "sha256": "4418a460bc662ab10fe6ffcd77857bdc1305d4ba9470fba8a4956dc6411f0379"
+          }
+        ],
+        "notes": {
+          "en": "- Optimize and improve the application !!",
+          "vi": "- Tối ưu và cải thiện ứng dụng !!"
+        }
+      }
+    },
+    "linux": {
+      "stable": {
+        "updated_at": "03:03 27/11/2026 UTC+7",
+        "version": "1.1.2",
+        "build": 365,
+        "warn_below_build": 363,
+        "min_build": 355,
+        "blocked_builds": [],
+        "notes": {
+          "en": "- Stability fixes",
+          "vi": "- Sửa lỗi ổn định"
+        },
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "appimage",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_arm64.AppImage",
+            "size": "71 MB",
+            "sha256": "e591a257d751872ec30e131504a04b865cfc2469b0f5dfb54e538ec7dda11ab7"
+          },
+          {
+            "arch": "arm64",
+            "type": "deb",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_arm64.deb",
+            "size": "52 MB",
+            "sha256": "4af0b116505923dca857d3d36a2a2595c907f69dd887fae163d13d80ae038a38"
+          },
+          {
+            "arch": "arm64",
+            "type": "rpm",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_arm64.rpm",
+            "size": "69 MB",
+            "sha256": "bec8e49bcb6ffea35380f40ca26a3f5dbe9a4f29559be34a4cfb4da7da0fc20a"
+          },
+          {
+            "arch": "x64",
+            "type": "appimage",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_x86_64.AppImage",
+            "size": "76 MB",
+            "sha256": "9256f0db78d14e3d375c85fb24925de6aa579c98cf8fb3037c683d9fe004915b"
+          },
+          {
+            "arch": "x64",
+            "type": "deb",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_x86_64.deb",
+            "size": "56 MB",
+            "sha256": "fb19c8d1610506cbc81d58e8319febc34e9fd51ee88799c39ec096245e22c793"
+          },
+          {
+            "arch": "x64",
+            "type": "rpm",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/latest/download/PlatformNext_x86_64.rpm",
+            "size": "74 MB",
+            "sha256": "1cd91d6f65e2b3c0b5717efa41742e09689b4b50b2062b4d3747783e421fcace"
+          }
+        ]
+      },
+      "beta": {
+        "updated_at": "23:36 23/12/2026 UTC+7",
+        "version": "1.1.3",
+        "build": 373,
+        "warn_below_build": 360,
+        "min_build": 355,
+        "artifacts": [
+          {
+            "arch": "arm64",
+            "type": "appimage",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_arm64.AppImage",
+            "size": "72 MB",
+            "sha256": "2bbd3ff7f53f1c168c2e16d31eeabddff9047a4c4f0b528c3b771d3d31349268"
+          },
+          {
+            "arch": "arm64",
+            "type": "deb",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_arm64.deb",
+            "size": "53 MB",
+            "sha256": "deb955e2870dc35dfe3c521d2629c00a7ad124f23e0b1e6c20833eaa37b76dfb"
+          },
+          {
+            "arch": "arm64",
+            "type": "rpm",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_arm64.rpm",
+            "size": "70 MB",
+            "sha256": "be02a2947365b3b64b7027afde83c02ab32786ce1ffea56b94e41092761fac85"
+          },
+          {
+            "arch": "x64",
+            "type": "appimage",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_x86_64.AppImage",
+            "size": "77 MB",
+            "sha256": "b276c51e80474c0d929be1aa9ec4744a9dd16882cb5ed57cddaa435333b2d451"
+          },
+          {
+            "arch": "x64",
+            "type": "deb",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_x86_64.deb",
+            "size": "57 MB",
+            "sha256": "986537d3afa27cdd512080f23d584c29053249fada55b5231ad54f1e07f17de9"
+          },
+          {
+            "arch": "x64",
+            "type": "rpm",
+            "url": "https://github.com/azzphucdev/PlatformNext-Releases/releases/download/v1.1.3-beta%2B373/PlatformNext_x86_64.rpm",
+            "size": "75 MB",
+            "sha256": "2797664e611772f09f05da643e5b2af8d1a964e4c31abc4ce1cf73b1f71d60a9"
+          }
+        ],
+        "notes": {
+          "en": "- Optimize and improve the application !!",
+          "vi": "- Tối ưu và cải thiện ứng dụng !!"
+        }
+      }
+    }
+  }
+}
